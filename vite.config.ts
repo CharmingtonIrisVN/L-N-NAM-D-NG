@@ -6,7 +6,6 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/L-N-NAM-D-NG/',
     plugins: [
       react(),
       tailwindcss(),
@@ -19,6 +18,7 @@ export default defineConfig(() => {
         closeBundle(error?: Error): void {
           if (error) {
             return;
+            base: '/L-N-NAM-D-NG/',
           }
           const distDir = path.resolve(__dirname, 'dist');
           const srcAssets = path.resolve(__dirname, 'src/assets');
