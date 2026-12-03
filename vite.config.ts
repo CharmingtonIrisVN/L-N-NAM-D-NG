@@ -18,7 +18,7 @@ export default defineConfig(() => {
         closeBundle(error?: Error): void {
           if (error) {
             return;
-            base: '/L-N-NAM-D-NG/',
+            base: '/LANNAMDUONG/',
           }
           const distDir = path.resolve(__dirname, 'dist');
           const srcAssets = path.resolve(__dirname, 'src/assets');
